@@ -1,0 +1,7 @@
+default_model: "llama3.2"
+models:
+  local:
+    type: "ollama"
+    model_name: "llama3.2"
+    base_url: "http://localhost:11434"
+

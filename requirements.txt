@@ -1,0 +1,8 @@
+ollama
+colorama
+pyyaml
+requests
+pyautogui
+pygetwindow
+pyperclip
+uiautomation
